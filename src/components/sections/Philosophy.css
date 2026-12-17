@@ -1,0 +1,49 @@
+.philosophy__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.philosophy__left {
+  position: sticky;
+  top: calc(var(--header-h) + 1.5rem);
+}
+
+.philosophy__desc {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: 2rem;
+  max-width: 28rem;
+}
+
+.philosophy__cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.philosophy__card-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 1rem 0 0.5rem;
+}
+
+.philosophy__card-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .philosophy__inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .philosophy__left {
+    position: static;
+  }
+}

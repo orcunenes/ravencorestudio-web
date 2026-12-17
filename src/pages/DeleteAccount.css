@@ -1,0 +1,42 @@
+.delete__intro {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: 2.5rem;
+}
+
+.delete__steps,
+.delete__list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.delete__steps li,
+.delete__list li {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.delete__steps {
+  list-style: decimal;
+}
+
+.delete__list {
+  list-style: disc;
+}
+
+.delete__email {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: var(--accent-cyan);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity var(--transition);
+}
+
+.delete__email:hover {
+  opacity: 0.75;
+}

@@ -1,0 +1,20 @@
+.apps__bento {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.apps__bento--featured {
+  grid-template-columns: 1fr;
+}
+
+.apps__bento .app-card--large {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .apps__bento {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,107 @@
+.roadmap__timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.roadmap__step {
+  display: flex;
+  flex-direction: column;
+}
+
+.roadmap__step-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.step-marker {
+  background: var(--item-accent, var(--accent-violet));
+  box-shadow: 0 0 24px color-mix(in srgb, var(--item-accent, var(--accent-violet)) 45%, transparent);
+}
+
+.roadmap__step-line {
+  flex: 1;
+  height: 2px;
+  margin-left: 0.75rem;
+  background: linear-gradient(90deg, var(--item-accent, var(--accent-violet)), transparent);
+  opacity: 0.5;
+}
+
+.roadmap__step:last-child .roadmap__step-line {
+  display: none;
+}
+
+.roadmap__card {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.roadmap__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.roadmap__eta {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.roadmap__name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.01em;
+}
+
+.roadmap__category {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--item-accent, var(--accent-cyan));
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 0.75rem;
+}
+
+.roadmap__desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .roadmap__timeline {
+    grid-template-columns: 1fr;
+    gap: 0;
+    position: relative;
+  }
+
+  .roadmap__step {
+    flex-direction: row;
+    gap: 1.25rem;
+    padding-bottom: 2rem;
+  }
+
+  .roadmap__step-head {
+    flex-direction: column;
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .roadmap__step-line {
+    width: 2px;
+    height: 100%;
+    min-height: 2rem;
+    margin-left: 0;
+    margin-top: 0.5rem;
+    background: linear-gradient(180deg, var(--item-accent, var(--accent-violet)), transparent);
+  }
+}
