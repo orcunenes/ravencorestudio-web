@@ -1,10 +1,12 @@
 # ravencorestudio-web
 
-Website of RavenCore Studio, my indie Android studio: [ravencorestudio.com](https://ravencorestudio.com)
+> **This is the old version.** It was replaced in December 2026 by a new site, which is live at [ravencorestudio.com](https://ravencorestudio.com). The code here is no longer updated.
+
+The previous website of RavenCore Studio, my game studio.
 
 ![Home page](docs/screenshot.png)
 
-It shows the apps, roadmap and changelog, and hosts the privacy policy and account deletion pages that Google Play asks for.
+It showed the apps, roadmap and changelog, and hosted the privacy policy and account deletion pages that Google Play asks for.
 
 - Turkish and English
 - Light and dark theme
